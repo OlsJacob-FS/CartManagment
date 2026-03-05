@@ -1,0 +1,14 @@
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/CartManagment.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/CartManagment.AssemblyInfoInputs.cache
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/CartManagment.AssemblyInfo.cs
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/CartManagment.csproj.CoreCompileInputs.cache
+/Users/jakeo/Documents/CartManagment/bin/Debug/net10.0/CartManagment
+/Users/jakeo/Documents/CartManagment/bin/Debug/net10.0/CartManagment.deps.json
+/Users/jakeo/Documents/CartManagment/bin/Debug/net10.0/CartManagment.runtimeconfig.json
+/Users/jakeo/Documents/CartManagment/bin/Debug/net10.0/CartManagment.dll
+/Users/jakeo/Documents/CartManagment/bin/Debug/net10.0/CartManagment.pdb
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/CartManagment.dll
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/refint/CartManagment.dll
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/CartManagment.pdb
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/CartManagment.genruntimeconfig.cache
+/Users/jakeo/Documents/CartManagment/obj/Debug/net10.0/ref/CartManagment.dll
